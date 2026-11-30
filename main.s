@@ -1,4 +1,3 @@
-
 .data
 out:   .space 12
 alpha: .word 5
